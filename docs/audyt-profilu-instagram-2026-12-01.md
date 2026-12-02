@@ -31,4 +31,7 @@ Adres Wybrzeże Gdyńskie 2 w polu adresu firmy.
 Serwis, Zima, Sea-Doo, Can-Am, Dojazd.
 
 ## Stan wdrożenia
-Niewdrożone. Chrome nie otworzył instagram.com/accounts/edit (nowa karta zawisła). Do zrobienia przez Karolinę w aplikacji lub przez wbudowaną przeglądarkę/sterowanie komputerem po jej zgodzie.
+Stan na 2.12.2026:
+- Bio: wdrożone i sprawdzone na żywo (117/150 znaków).
+- Nazwa "BRP Warszawa | Sea-Doo Can-Am": zmieniona w Centrum kont Meta (widoczna tam od razu); publiczny podgląd (Firecrawl) mógł jeszcze pokazywać starą nazwę z pamięci podręcznej, sprawdzić ponownie. Meta pozwala zmienić nazwę tylko 2 razy w 14 dni.
+- Przypięcia 3 postów, kategoria, zdjęcie profilowe, wyróżnione (highlights): niewdrożone, wymagają aplikacji Instagram lub menu postów na profilu.
